@@ -1,0 +1,4 @@
+# Optional enhanced stack. Basic mode needs only the Python standard library.
+langgraph>=1,<2
+chromadb>=1,<2
+sentence-transformers>=5,<6

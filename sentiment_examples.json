@@ -1,0 +1,14 @@
+[
+  {"id":"S-01","text":"这服务真棒，三天都没人回复。","platform":"虚构情感示例","author":"demo01"},
+  {"id":"S-02","text":"发货真快，一周还没发货。","platform":"虚构情感示例","author":"demo02"},
+  {"id":"S-03","text":"好一个贴心客服，让我等了三天。","platform":"虚构情感示例","author":"demo03"},
+  {"id":"S-04","text":"首发价格不合理。","platform":"虚构情感示例","author":"demo04"},
+  {"id":"S-05","text":"这个产品不是不好用。","platform":"虚构情感示例","author":"demo05"},
+  {"id":"S-06","text":"质量没有问题，客服很耐心。","platform":"虚构情感示例","author":"demo06"},
+  {"id":"S-07","text":"服务很好，但价格太贵。","platform":"虚构情感示例","author":"demo07"},
+  {"id":"S-08","text":"呵呵。","platform":"虚构情感示例","author":"demo08"},
+  {"id":"S-09","text":"发布会在周五举行。","platform":"虚构情感示例","author":"demo09"},
+  {"id":"S-10","text":"这也叫服务？","platform":"虚构情感示例","author":"demo10"},
+  {"id":"S-11","text":"服务真棒，问题解决了。","platform":"虚构情感示例","author":"demo11"},
+  {"id":"S-12","text":"听说电池坏了，尚待核实。","platform":"虚构情感示例","author":"demo12"}
+]
